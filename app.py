@@ -7,7 +7,7 @@ from rag_utility import process_document_to_chroma_db, answer_question
 #set the working dierctory
 working_dir = os.path.dirname(os.path.abspath((__file__)))
 
-st.title("✨ gemini--3.8-flash - Document RAG")
+st.title("✨ gemini-4-hydrogen - Document RAG")
 
 #file uploader widget
 uploaded_file = st.file_uploader("Upload a PDF file", type=["pdf"])
@@ -29,6 +29,6 @@ if st.button("Answer"):
 
     answer = answer_question(user_question)
 
-    st.markdown("### gemini--3.8-flash Response")
+    st.markdown("### gemini-4-hydrogen Response")
     st.markdown(answer)
 
