@@ -16,7 +16,7 @@ working_dir = os.path.dirname(os.path.abspath((__file__)))
 #load the embedding model
 embedding = HuggingFaceEmbeddings()
 
-#Load the gemini-3.8-flash from Gemini
+# Load gemini-4-hydrogen from Gemini
 llm = ChatGoogleGenerativeAI(
     model="gemini-4-hydrogen",
     temperature=0,
@@ -52,7 +52,7 @@ def answer_question(user_question):
     #Create a retreiver object for document search
     retriever = vectordb.as_retriever()
 
-    #Create a RetrievaLQA chain to answer user questions using gemini-3.8-flash
+    # Create a RetrievalQA chain to answer user questions using gemini-4-hydrogen
     qa_chain = RetrievalQA.from_chain_type(
         llm = llm,
         chain_type = "stuff",
