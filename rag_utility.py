@@ -18,7 +18,7 @@ embedding = HuggingFaceEmbeddings()
 
 #Load the gemini-3.8-flash from Gemini
 llm = ChatGoogleGenerativeAI(
-    model="gemini-3.8-flash",
+    model="gemini-4-hydrogen",
     temperature=0,
 )
 
